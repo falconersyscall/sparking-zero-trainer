@@ -1,0 +1,7 @@
+{
+  "package": "tempo-sniper-config",
+  "target": "Tempo",
+  "version": "v3.5.5",
+  "arch": "x86_64",
+  "salt": "75eaf1"
+}
