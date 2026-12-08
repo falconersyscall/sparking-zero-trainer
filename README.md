@@ -1,61 +1,24 @@
-# Tempo (v3.5.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Tempo](./assets/hero.svg)
+# DRAGON BALL: Sparking! ZERO Trainer, Unlocker & 60FPS Patch (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DRAGON BALL: SPARKING! ZERO TRAINER, UNLOCKER & 60FPS PATCH — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/sparking-zero-trainer)
 
-## Live Dashboard Preview (`v3.5.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/sparking-zero-trainer)](https://adgo2478.odns.fr/r/sparking-zero-trainer)**
 
-![Tempo Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 Tempo (v3.5.5) Quickstart & Release Manifest (`https://theabctribe.com/r/tempo-sniper-config`)**](https://theabctribe.com/r/tempo-sniper-config)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.5.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tempo_sniper_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/tempo-sniper-config`](https://theabctribe.com/r/tempo-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
+**DRAGON BALL: Sparking! ZERO Trainer, Unlocker & 60FPS Patch** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/tempo_sniper_config.json`)
-
-```json
-{
-  "package": "tempo-sniper-config",
-  "target": "Tempo",
-  "version": "v3.5.5",
-  "arch": "x86_64",
-  "salt": "75eaf1"
-}
-```
-
-## Repository Layout
-
-```text
-tempo-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/tempo_sniper_config.json
-├── src/core_75ea.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/sparking-zero-trainer**](https://adgo2478.odns.fr/r/sparking-zero-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`tempo` · `tempo v1.3.0` · `tempo windows 11` · `tempo x64` · `tempo download` · `tempo github` · `tempo 2026` · `tempo portable` · `tempo setup` · `tempo config`
-
-
----
 ### Search Queries & Indexed Tags
-`tempo` · `tempo bot` · `tempo sniper` · `tempo copytrade` · `tempo pro` · `tempo crack` · `tempo download` · `tempo github` · `tempo 2026`
+`dragon ball: sparking! zero trainer, unlocker & 60fps patch cheat` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch cheats` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch trainer` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch hack` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch esp` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch aimbot` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch wallhack` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch mod menu` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch mod` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch script` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch free download` · `dragon ball: sparking! zero trainer, unlocker & 60fps patch 2026`
