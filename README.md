@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Tempo (v3.5.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Tempo (v3.5.5) Quickstart & Release Manifest (`https://theabctribe.com/r/tempo-sniper-config`)**](https://theabctribe.com/r/tempo-sniper-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tempo_sniper_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/tempo-sniper-config`](https://theabctribe.com/r/tempo-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ tempo-sniper-config/
 ## Search Tags & Related Queries
 
 `tempo` · `tempo v1.3.0` · `tempo windows 11` · `tempo x64` · `tempo download` · `tempo github` · `tempo 2026` · `tempo portable` · `tempo setup` · `tempo config`
+
+
+---
+### Search Queries & Indexed Tags
+`tempo` · `tempo bot` · `tempo sniper` · `tempo copytrade` · `tempo pro` · `tempo crack` · `tempo download` · `tempo github` · `tempo 2026`
